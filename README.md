@@ -1,4 +1,9 @@
 # 🍞 PyDaria - Arquitetura Definitiva para Projetos Flask
+![Python](https://img.shields.io/badge/Python-3.9+-blue)
+![Flask](https://img.shields.io/badge/Flask-3.0-green)
+![Tests](https://img.shields.io/badge/Tests-Passing-brightgreen)
+![License](https://img.shields.io/badge/License-MIT-red)
+
 
 Este repositório contém meu código de estudos baseado na aula **"A arquitetura definitiva para seus projetos Flask"** apresentada por Bruno Rocha (CodeShow) na conferência Pyjamas.live.
 
