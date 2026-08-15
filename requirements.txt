@@ -1,0 +1,10 @@
+ dynaconf==3.2.4
+Flask-Admin==1.6.1
+Flask-Bootstrap==3.3.7.1
+Flask-RESTful==0.3.10
+flask-shell-ipython==0.4.1
+flask-simplelogin==0.3.0
+Flask-SQLAlchemy==3.1.1
+Flask==3.0.0
+SQLAlchemy==2.0.50
+SQLAlchemy-serializer==1.6.3
